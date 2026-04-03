@@ -1,0 +1,270 @@
+:root{
+    --cor-principal:#390404;
+    --cor-secundario:#0b0a0a;
+    --botao:#f32d2d;
+    --cor-de-fundo:#F5F5F5;
+    --font-principal:'Inter';
+    --botao-efeito:#d31c1c;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--cor-de-fundo);
+    color: var(--cor-principal);
+    font-family: var(--font-principal);
+    font-size: 20px;
+}
+
+.principal{
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("fotos/doadora.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    text-align: center;
+    color: white;
+}
+
+.container{
+    display: block;
+}
+
+
+.container__caixa{
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 80px;
+}
+
+.container__titulo{
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+
+.container__subtitulo{
+    font-size: 1rem;
+    color: #f0f0f0;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+
+.container__imagem{
+    width: 80%;
+    max-width: 300px;
+    margin: 1em auto;
+}
+
+.container__botao{
+    background-color: var(--botao);
+    border-radius: 8px;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    transition: 0.3s;
+    outline: none;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.container__botao:hover{
+    background-color: var(--botao-efeito);
+}
+
+
+.botao_secundario{
+    background-color: transparent;
+    border: 2px solid white;
+    opacity: 0.8;
+}
+
+.container__aviso{
+    font-size: 0.9rem;
+    color: #dddddd;
+}
+
+
+strong{
+    color: #ff4d4d;;
+    font-weight: 600;
+}
+
+.container_secundario{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    margin: 4em 6em;
+}
+
+.descricao_titulo{
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: var(--cor-principal);
+    margin-bottom: 0.5em;
+}
+
+.descricao_texto{
+    color: var(--cor-secundario);
+}
+
+.secundario_botao{
+    display: inline-block;
+    margin-top: 1em;
+}
+.container_descricao{
+    padding: 1em;
+}
+.etapas{
+    text-align: center;
+}
+
+.etapas_titulo{
+    font-size: 2.5rem;
+    color: var(--cor-principal);
+}
+
+.etapas_lista{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style-type: none;
+    margin: 3em 0;
+}
+
+.lista_item{
+    font-size: 1.5rem;
+    color: var(--cor-principal);
+}
+.rodape{
+    text-align: center;
+    margin: 3em 2em;
+}
+
+.logo{
+    width: 400px;
+    margin-bottom: 1em;
+}
+
+.rodape_lista{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style-type: none;
+    margin-top: 1em;
+}
+
+.lista_link a{
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+.lista_link a:hover{
+    color: var(--botao);
+}
+
+.rodape_texto{
+    margin: 1em 0;
+    color: var(--cor-secundario);
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px){
+
+    body{
+        font-size: 16px;
+    }
+
+    .principal{
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .container__caixa{
+        max-width: 100%;
+        padding: 0 10px;
+        gap: 15px;
+    }
+
+    .container__titulo{
+        font-size: 1.8rem;
+    }
+
+    .container__subtitulo{
+        font-size: 0.9rem;
+    }
+
+    .container__botao{
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+
+    .container_secundario{
+        display: flex;
+        flex-direction: column-reverse;
+        margin: 2em 1em;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .container__imagem{
+        width: 80%;
+        max-width: 250px;
+    }
+
+    .descricao_titulo{
+        font-size: 1.5rem;
+    }
+
+    .descricao_texto{
+        font-size: 0.9rem;
+    }
+
+    .etapas_lista{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .lista_item{
+        font-size: 1.2rem;
+    }
+
+    .etapas_titulo{
+        font-size: 1.5rem;
+        padding: 0 10px;
+    }
+
+    .rodape{
+        margin: 2em 1em;
+    }
+
+    .rodape_lista{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo{
+        width: 300px;
+    }
+
+    .rodape_texto{
+        font-size: 12px;
+        padding: 0 10px;
+    }
+}
