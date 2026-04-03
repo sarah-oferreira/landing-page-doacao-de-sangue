@@ -47,7 +47,8 @@ Durante o desenvolvimento deste projeto, foram trabalhados conceitos importantes
 
 ## 📸 Preview
 
-<img width="1278" height="712" alt="image" src="https://github.com/user-attachments/assets/2eb11a5f-5ca3-4843-893c-d8ecaa0f8544" />  
+<img width="1269" height="704" alt="image" src="https://github.com/user-attachments/assets/9e845cc9-3036-48e4-abeb-c91c4d5e54e7" />
+
 <img width="1273" height="704" alt="image" src="https://github.com/user-attachments/assets/fea9f2d2-f7f8-44f9-8138-0f61f6977e17" />  
 <img width="1254" height="688" alt="image" src="https://github.com/user-attachments/assets/0d2fbc9f-0b92-4a97-8c18-d609210a587c" />  
 <img width="1258" height="678" alt="image" src="https://github.com/user-attachments/assets/366400d3-bab9-49b7-ab92-d47d78acff39" />  
