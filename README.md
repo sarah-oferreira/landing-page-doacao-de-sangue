@@ -64,8 +64,7 @@ O projeto está disponível online através da Vercel:
 
 ## 👩‍💻 Desenvolvido por
 
-Sarah Ferreira
-🔗 https://github.com/sarah-oferreira
+[Sarah Oliveira Ferreira](https://github.com/sarah-oferreira)
 
 ---
 
