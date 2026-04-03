@@ -48,11 +48,13 @@ Durante o desenvolvimento deste projeto, foram trabalhados conceitos importantes
 ## 📸 Preview
 
 <img width="1269" height="704" alt="image" src="https://github.com/user-attachments/assets/9e845cc9-3036-48e4-abeb-c91c4d5e54e7" />
+<img width="1245" height="695" alt="image" src="https://github.com/user-attachments/assets/1ad381df-3083-4136-ae8f-a141ead752ea" />
+<img width="1244" height="515" alt="image" src="https://github.com/user-attachments/assets/99314fb2-6b5e-4c4f-8fa4-9cd43edec3dc" />
+<img width="1253" height="665" alt="image" src="https://github.com/user-attachments/assets/66d4a455-d9e8-4891-b3a3-37f8dcd715d4" />
+<img width="1254" height="640" alt="image" src="https://github.com/user-attachments/assets/1107670d-154e-4587-8051-d8be0255a297" />
 
-<img width="1273" height="704" alt="image" src="https://github.com/user-attachments/assets/fea9f2d2-f7f8-44f9-8138-0f61f6977e17" />  
-<img width="1254" height="688" alt="image" src="https://github.com/user-attachments/assets/0d2fbc9f-0b92-4a97-8c18-d609210a587c" />  
-<img width="1258" height="678" alt="image" src="https://github.com/user-attachments/assets/366400d3-bab9-49b7-ab92-d47d78acff39" />  
-<img width="1261" height="650" alt="image" src="https://github.com/user-attachments/assets/93723c76-da7d-49ea-a3f8-73cfbbfec012" />
+
+
 
 ---
 ## 🌐 Deploy
