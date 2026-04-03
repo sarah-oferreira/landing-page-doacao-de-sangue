@@ -59,7 +59,7 @@ Durante o desenvolvimento deste projeto, foram trabalhados conceitos importantes
 
 
 ---
-##🌐 Deploy
+## 🌐 Deploy
 
 O projeto está disponível online através da Vercel:
 
