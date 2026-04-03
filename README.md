@@ -63,7 +63,7 @@ Durante o desenvolvimento deste projeto, foram trabalhados conceitos importantes
 
 O projeto está disponível online através da Vercel:
 
-🔗 https://seu-site.vercel.app
+🔗 https://landing-page-doacao-de-sangue.vercel.app
 
 ---
 
